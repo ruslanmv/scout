@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:11:24.083061+00:00",
+  "generated_at": "2026-11-29T14:14:45.522313+00:00",
   "batch_count": 180,
   "goals": [
     "career",
@@ -19,7 +19,7 @@
   "reports": [
     {
       "report_id": "worldwide-global-career-developer",
-      "generated_at": "2026-11-28T14:11:24.042911+00:00",
+      "generated_at": "2026-11-29T14:14:45.495700+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -884,7 +884,7 @@
     },
     {
       "report_id": "worldwide-global-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.043206+00:00",
+      "generated_at": "2026-11-29T14:14:45.495882+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -1749,7 +1749,7 @@
     },
     {
       "report_id": "worldwide-global-career-student",
-      "generated_at": "2026-11-28T14:11:24.043439+00:00",
+      "generated_at": "2026-11-29T14:14:45.496037+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -2614,7 +2614,7 @@
     },
     {
       "report_id": "worldwide-global-career-founder",
-      "generated_at": "2026-11-28T14:11:24.043663+00:00",
+      "generated_at": "2026-11-29T14:14:45.496182+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -3479,7 +3479,7 @@
     },
     {
       "report_id": "worldwide-global-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.043883+00:00",
+      "generated_at": "2026-11-29T14:14:45.496324+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -4344,7 +4344,7 @@
     },
     {
       "report_id": "worldwide-global-career-agent",
-      "generated_at": "2026-11-28T14:11:24.044121+00:00",
+      "generated_at": "2026-11-29T14:14:45.496501+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -5209,7 +5209,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.044361+00:00",
+      "generated_at": "2026-11-29T14:14:45.496664+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -6074,7 +6074,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.044584+00:00",
+      "generated_at": "2026-11-29T14:14:45.496816+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -6939,7 +6939,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.044805+00:00",
+      "generated_at": "2026-11-29T14:14:45.496960+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -7804,7 +7804,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.045060+00:00",
+      "generated_at": "2026-11-29T14:14:45.497136+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -8669,7 +8669,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.045325+00:00",
+      "generated_at": "2026-11-29T14:14:45.497276+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -9534,7 +9534,7 @@
     },
     {
       "report_id": "worldwide-global-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.045559+00:00",
+      "generated_at": "2026-11-29T14:14:45.497420+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -10399,7 +10399,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.045784+00:00",
+      "generated_at": "2026-11-29T14:14:45.497584+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -11264,7 +11264,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.046010+00:00",
+      "generated_at": "2026-11-29T14:14:45.497727+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -12129,7 +12129,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.046252+00:00",
+      "generated_at": "2026-11-29T14:14:45.497864+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -12994,7 +12994,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.046474+00:00",
+      "generated_at": "2026-11-29T14:14:45.498004+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -13859,7 +13859,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.046681+00:00",
+      "generated_at": "2026-11-29T14:14:45.498141+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -14724,7 +14724,7 @@
     },
     {
       "report_id": "worldwide-global-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.046891+00:00",
+      "generated_at": "2026-11-29T14:14:45.498277+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -15589,7 +15589,7 @@
     },
     {
       "report_id": "worldwide-global-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.047109+00:00",
+      "generated_at": "2026-11-29T14:14:45.498424+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -16454,7 +16454,7 @@
     },
     {
       "report_id": "worldwide-global-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.047340+00:00",
+      "generated_at": "2026-11-29T14:14:45.498585+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -17319,7 +17319,7 @@
     },
     {
       "report_id": "worldwide-global-startup-student",
-      "generated_at": "2026-11-28T14:11:24.047547+00:00",
+      "generated_at": "2026-11-29T14:14:45.498723+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -18184,7 +18184,7 @@
     },
     {
       "report_id": "worldwide-global-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.047751+00:00",
+      "generated_at": "2026-11-29T14:14:45.498865+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -19049,7 +19049,7 @@
     },
     {
       "report_id": "worldwide-global-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.047962+00:00",
+      "generated_at": "2026-11-29T14:14:45.499003+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -19914,7 +19914,7 @@
     },
     {
       "report_id": "worldwide-global-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.048178+00:00",
+      "generated_at": "2026-11-29T14:14:45.499139+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -20779,7 +20779,7 @@
     },
     {
       "report_id": "worldwide-global-research-developer",
-      "generated_at": "2026-11-28T14:11:24.048404+00:00",
+      "generated_at": "2026-11-29T14:14:45.499285+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -21644,7 +21644,7 @@
     },
     {
       "report_id": "worldwide-global-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.048622+00:00",
+      "generated_at": "2026-11-29T14:14:45.499445+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -22509,7 +22509,7 @@
     },
     {
       "report_id": "worldwide-global-research-student",
-      "generated_at": "2026-11-28T14:11:24.048824+00:00",
+      "generated_at": "2026-11-29T14:14:45.499585+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -23374,7 +23374,7 @@
     },
     {
       "report_id": "worldwide-global-research-founder",
-      "generated_at": "2026-11-28T14:11:24.049030+00:00",
+      "generated_at": "2026-11-29T14:14:45.499725+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -24239,7 +24239,7 @@
     },
     {
       "report_id": "worldwide-global-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.049280+00:00",
+      "generated_at": "2026-11-29T14:14:45.499866+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -25104,7 +25104,7 @@
     },
     {
       "report_id": "worldwide-global-research-agent",
-      "generated_at": "2026-11-28T14:11:24.049548+00:00",
+      "generated_at": "2026-11-29T14:14:45.500036+00:00",
       "location": {
         "country": "Worldwide",
         "city": null
@@ -25969,7 +25969,7 @@
     },
     {
       "report_id": "italy-rome-career-developer",
-      "generated_at": "2026-11-28T14:11:24.049769+00:00",
+      "generated_at": "2026-11-29T14:14:45.500175+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -26831,7 +26831,7 @@
     },
     {
       "report_id": "italy-rome-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.049985+00:00",
+      "generated_at": "2026-11-29T14:14:45.500318+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -27695,7 +27695,7 @@
     },
     {
       "report_id": "italy-rome-career-student",
-      "generated_at": "2026-11-28T14:11:24.050219+00:00",
+      "generated_at": "2026-11-29T14:14:45.500476+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -28557,7 +28557,7 @@
     },
     {
       "report_id": "italy-rome-career-founder",
-      "generated_at": "2026-11-28T14:11:24.050440+00:00",
+      "generated_at": "2026-11-29T14:14:45.500635+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -29419,7 +29419,7 @@
     },
     {
       "report_id": "italy-rome-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.050650+00:00",
+      "generated_at": "2026-11-29T14:14:45.500777+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -30281,7 +30281,7 @@
     },
     {
       "report_id": "italy-rome-career-agent",
-      "generated_at": "2026-11-28T14:11:24.050862+00:00",
+      "generated_at": "2026-11-29T14:14:45.500919+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -31143,7 +31143,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.051067+00:00",
+      "generated_at": "2026-11-29T14:14:45.501056+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -32007,7 +32007,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.051299+00:00",
+      "generated_at": "2026-11-29T14:14:45.501195+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -32871,7 +32871,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.051514+00:00",
+      "generated_at": "2026-11-29T14:14:45.501332+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -33733,7 +33733,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.051732+00:00",
+      "generated_at": "2026-11-29T14:14:45.501486+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -34595,7 +34595,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.051944+00:00",
+      "generated_at": "2026-11-29T14:14:45.501626+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -35457,7 +35457,7 @@
     },
     {
       "report_id": "italy-rome-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.052167+00:00",
+      "generated_at": "2026-11-29T14:14:45.501767+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -36319,7 +36319,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.052394+00:00",
+      "generated_at": "2026-11-29T14:14:45.501906+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -37183,7 +37183,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.052609+00:00",
+      "generated_at": "2026-11-29T14:14:45.502044+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -38047,7 +38047,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.052818+00:00",
+      "generated_at": "2026-11-29T14:14:45.502183+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -38909,7 +38909,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.053035+00:00",
+      "generated_at": "2026-11-29T14:14:45.502321+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -39771,7 +39771,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.053290+00:00",
+      "generated_at": "2026-11-29T14:14:45.502472+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -40633,7 +40633,7 @@
     },
     {
       "report_id": "italy-rome-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.053517+00:00",
+      "generated_at": "2026-11-29T14:14:45.502615+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -41495,7 +41495,7 @@
     },
     {
       "report_id": "italy-rome-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.053733+00:00",
+      "generated_at": "2026-11-29T14:14:45.502752+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -42359,7 +42359,7 @@
     },
     {
       "report_id": "italy-rome-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.053960+00:00",
+      "generated_at": "2026-11-29T14:14:45.502893+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -43223,7 +43223,7 @@
     },
     {
       "report_id": "italy-rome-startup-student",
-      "generated_at": "2026-11-28T14:11:24.054251+00:00",
+      "generated_at": "2026-11-29T14:14:45.503060+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -44085,7 +44085,7 @@
     },
     {
       "report_id": "italy-rome-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.054467+00:00",
+      "generated_at": "2026-11-29T14:14:45.503196+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -44947,7 +44947,7 @@
     },
     {
       "report_id": "italy-rome-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.054685+00:00",
+      "generated_at": "2026-11-29T14:14:45.503334+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -45809,7 +45809,7 @@
     },
     {
       "report_id": "italy-rome-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.054897+00:00",
+      "generated_at": "2026-11-29T14:14:45.503486+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -46671,7 +46671,7 @@
     },
     {
       "report_id": "italy-rome-research-developer",
-      "generated_at": "2026-11-28T14:11:24.055114+00:00",
+      "generated_at": "2026-11-29T14:14:45.503633+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -47535,7 +47535,7 @@
     },
     {
       "report_id": "italy-rome-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.055349+00:00",
+      "generated_at": "2026-11-29T14:14:45.503771+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -48399,7 +48399,7 @@
     },
     {
       "report_id": "italy-rome-research-student",
-      "generated_at": "2026-11-28T14:11:24.055556+00:00",
+      "generated_at": "2026-11-29T14:14:45.503906+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -49261,7 +49261,7 @@
     },
     {
       "report_id": "italy-rome-research-founder",
-      "generated_at": "2026-11-28T14:11:24.055760+00:00",
+      "generated_at": "2026-11-29T14:14:45.504040+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -50123,7 +50123,7 @@
     },
     {
       "report_id": "italy-rome-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.055961+00:00",
+      "generated_at": "2026-11-29T14:14:45.504174+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -50985,7 +50985,7 @@
     },
     {
       "report_id": "italy-rome-research-agent",
-      "generated_at": "2026-11-28T14:11:24.056177+00:00",
+      "generated_at": "2026-11-29T14:14:45.504312+00:00",
       "location": {
         "country": "Italy",
         "city": "Rome"
@@ -51847,7 +51847,7 @@
     },
     {
       "report_id": "italy-milan-career-developer",
-      "generated_at": "2026-11-28T14:11:24.056401+00:00",
+      "generated_at": "2026-11-29T14:14:45.504460+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -52712,7 +52712,7 @@
     },
     {
       "report_id": "italy-milan-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.056611+00:00",
+      "generated_at": "2026-11-29T14:14:45.504616+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -53577,7 +53577,7 @@
     },
     {
       "report_id": "italy-milan-career-student",
-      "generated_at": "2026-11-28T14:11:24.056819+00:00",
+      "generated_at": "2026-11-29T14:14:45.504757+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -54442,7 +54442,7 @@
     },
     {
       "report_id": "italy-milan-career-founder",
-      "generated_at": "2026-11-28T14:11:24.057019+00:00",
+      "generated_at": "2026-11-29T14:14:45.504934+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -55307,7 +55307,7 @@
     },
     {
       "report_id": "italy-milan-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.057238+00:00",
+      "generated_at": "2026-11-29T14:14:45.505083+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -56172,7 +56172,7 @@
     },
     {
       "report_id": "italy-milan-career-agent",
-      "generated_at": "2026-11-28T14:11:24.057449+00:00",
+      "generated_at": "2026-11-29T14:14:45.505234+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -57037,7 +57037,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.057665+00:00",
+      "generated_at": "2026-11-29T14:14:45.505373+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -57902,7 +57902,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.057887+00:00",
+      "generated_at": "2026-11-29T14:14:45.505542+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -58767,7 +58767,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.058097+00:00",
+      "generated_at": "2026-11-29T14:14:45.505689+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -59632,7 +59632,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.058328+00:00",
+      "generated_at": "2026-11-29T14:14:45.505826+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -60497,7 +60497,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.058576+00:00",
+      "generated_at": "2026-11-29T14:14:45.505996+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -61362,7 +61362,7 @@
     },
     {
       "report_id": "italy-milan-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.058800+00:00",
+      "generated_at": "2026-11-29T14:14:45.506139+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -62227,7 +62227,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.059013+00:00",
+      "generated_at": "2026-11-29T14:14:45.506279+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -63092,7 +63092,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.059239+00:00",
+      "generated_at": "2026-11-29T14:14:45.506417+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -63957,7 +63957,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.059450+00:00",
+      "generated_at": "2026-11-29T14:14:45.506567+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -64822,7 +64822,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.059673+00:00",
+      "generated_at": "2026-11-29T14:14:45.506708+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -65687,7 +65687,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.059877+00:00",
+      "generated_at": "2026-11-29T14:14:45.506841+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -66552,7 +66552,7 @@
     },
     {
       "report_id": "italy-milan-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.060079+00:00",
+      "generated_at": "2026-11-29T14:14:45.506976+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -67417,7 +67417,7 @@
     },
     {
       "report_id": "italy-milan-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.060306+00:00",
+      "generated_at": "2026-11-29T14:14:45.507114+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -68282,7 +68282,7 @@
     },
     {
       "report_id": "italy-milan-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.060520+00:00",
+      "generated_at": "2026-11-29T14:14:45.507253+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -69147,7 +69147,7 @@
     },
     {
       "report_id": "italy-milan-startup-student",
-      "generated_at": "2026-11-28T14:11:24.060730+00:00",
+      "generated_at": "2026-11-29T14:14:45.507394+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -70012,7 +70012,7 @@
     },
     {
       "report_id": "italy-milan-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.060935+00:00",
+      "generated_at": "2026-11-29T14:14:45.507550+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -70877,7 +70877,7 @@
     },
     {
       "report_id": "italy-milan-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.061142+00:00",
+      "generated_at": "2026-11-29T14:14:45.507689+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -71742,7 +71742,7 @@
     },
     {
       "report_id": "italy-milan-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.061365+00:00",
+      "generated_at": "2026-11-29T14:14:45.507825+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -72607,7 +72607,7 @@
     },
     {
       "report_id": "italy-milan-research-developer",
-      "generated_at": "2026-11-28T14:11:24.061576+00:00",
+      "generated_at": "2026-11-29T14:14:45.507966+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -73472,7 +73472,7 @@
     },
     {
       "report_id": "italy-milan-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.061790+00:00",
+      "generated_at": "2026-11-29T14:14:45.508108+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -74337,7 +74337,7 @@
     },
     {
       "report_id": "italy-milan-research-student",
-      "generated_at": "2026-11-28T14:11:24.061999+00:00",
+      "generated_at": "2026-11-29T14:14:45.508244+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -75202,7 +75202,7 @@
     },
     {
       "report_id": "italy-milan-research-founder",
-      "generated_at": "2026-11-28T14:11:24.062238+00:00",
+      "generated_at": "2026-11-29T14:14:45.508380+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -76067,7 +76067,7 @@
     },
     {
       "report_id": "italy-milan-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.062453+00:00",
+      "generated_at": "2026-11-29T14:14:45.508527+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -76932,7 +76932,7 @@
     },
     {
       "report_id": "italy-milan-research-agent",
-      "generated_at": "2026-11-28T14:11:24.062665+00:00",
+      "generated_at": "2026-11-29T14:14:45.508684+00:00",
       "location": {
         "country": "Italy",
         "city": "Milan"
@@ -77797,7 +77797,7 @@
     },
     {
       "report_id": "italy-turin-career-developer",
-      "generated_at": "2026-11-28T14:11:24.062876+00:00",
+      "generated_at": "2026-11-29T14:14:45.508829+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -78659,7 +78659,7 @@
     },
     {
       "report_id": "italy-turin-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.063133+00:00",
+      "generated_at": "2026-11-29T14:14:45.509010+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -79523,7 +79523,7 @@
     },
     {
       "report_id": "italy-turin-career-student",
-      "generated_at": "2026-11-28T14:11:24.063359+00:00",
+      "generated_at": "2026-11-29T14:14:45.509144+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -80385,7 +80385,7 @@
     },
     {
       "report_id": "italy-turin-career-founder",
-      "generated_at": "2026-11-28T14:11:24.063575+00:00",
+      "generated_at": "2026-11-29T14:14:45.509293+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -81247,7 +81247,7 @@
     },
     {
       "report_id": "italy-turin-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.063789+00:00",
+      "generated_at": "2026-11-29T14:14:45.509446+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -82109,7 +82109,7 @@
     },
     {
       "report_id": "italy-turin-career-agent",
-      "generated_at": "2026-11-28T14:11:24.064006+00:00",
+      "generated_at": "2026-11-29T14:14:45.509593+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -82971,7 +82971,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.064241+00:00",
+      "generated_at": "2026-11-29T14:14:45.509738+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -83835,7 +83835,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.064467+00:00",
+      "generated_at": "2026-11-29T14:14:45.509882+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -84699,7 +84699,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.064678+00:00",
+      "generated_at": "2026-11-29T14:14:45.510023+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -85561,7 +85561,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.064895+00:00",
+      "generated_at": "2026-11-29T14:14:45.510165+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -86423,7 +86423,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.065105+00:00",
+      "generated_at": "2026-11-29T14:14:45.510302+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -87285,7 +87285,7 @@
     },
     {
       "report_id": "italy-turin-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.065337+00:00",
+      "generated_at": "2026-11-29T14:14:45.510458+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -88147,7 +88147,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.065566+00:00",
+      "generated_at": "2026-11-29T14:14:45.510606+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -89011,7 +89011,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.065783+00:00",
+      "generated_at": "2026-11-29T14:14:45.510749+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -89875,7 +89875,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.066005+00:00",
+      "generated_at": "2026-11-29T14:14:45.510888+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -90737,7 +90737,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.066250+00:00",
+      "generated_at": "2026-11-29T14:14:45.511029+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -91599,7 +91599,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.066469+00:00",
+      "generated_at": "2026-11-29T14:14:45.511172+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -92461,7 +92461,7 @@
     },
     {
       "report_id": "italy-turin-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.066682+00:00",
+      "generated_at": "2026-11-29T14:14:45.511310+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -93323,7 +93323,7 @@
     },
     {
       "report_id": "italy-turin-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.066895+00:00",
+      "generated_at": "2026-11-29T14:14:45.511463+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -94187,7 +94187,7 @@
     },
     {
       "report_id": "italy-turin-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.067119+00:00",
+      "generated_at": "2026-11-29T14:14:45.511613+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -95051,7 +95051,7 @@
     },
     {
       "report_id": "italy-turin-startup-student",
-      "generated_at": "2026-11-28T14:11:24.067342+00:00",
+      "generated_at": "2026-11-29T14:14:45.511750+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -95913,7 +95913,7 @@
     },
     {
       "report_id": "italy-turin-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.067592+00:00",
+      "generated_at": "2026-11-29T14:14:45.511915+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -96775,7 +96775,7 @@
     },
     {
       "report_id": "italy-turin-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.067803+00:00",
+      "generated_at": "2026-11-29T14:14:45.512055+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -97637,7 +97637,7 @@
     },
     {
       "report_id": "italy-turin-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.068020+00:00",
+      "generated_at": "2026-11-29T14:14:45.512197+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -98499,7 +98499,7 @@
     },
     {
       "report_id": "italy-turin-research-developer",
-      "generated_at": "2026-11-28T14:11:24.068246+00:00",
+      "generated_at": "2026-11-29T14:14:45.512342+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -99363,7 +99363,7 @@
     },
     {
       "report_id": "italy-turin-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.068547+00:00",
+      "generated_at": "2026-11-29T14:14:45.512506+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -100227,7 +100227,7 @@
     },
     {
       "report_id": "italy-turin-research-student",
-      "generated_at": "2026-11-28T14:11:24.068770+00:00",
+      "generated_at": "2026-11-29T14:14:45.512664+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -101089,7 +101089,7 @@
     },
     {
       "report_id": "italy-turin-research-founder",
-      "generated_at": "2026-11-28T14:11:24.068982+00:00",
+      "generated_at": "2026-11-29T14:14:45.512811+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -101951,7 +101951,7 @@
     },
     {
       "report_id": "italy-turin-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.069225+00:00",
+      "generated_at": "2026-11-29T14:14:45.512955+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -102813,7 +102813,7 @@
     },
     {
       "report_id": "italy-turin-research-agent",
-      "generated_at": "2026-11-28T14:11:24.069462+00:00",
+      "generated_at": "2026-11-29T14:14:45.513100+00:00",
       "location": {
         "country": "Italy",
         "city": "Turin"
@@ -103675,7 +103675,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-developer",
-      "generated_at": "2026-11-28T14:11:24.069683+00:00",
+      "generated_at": "2026-11-29T14:14:45.513245+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -104540,7 +104540,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.069902+00:00",
+      "generated_at": "2026-11-29T14:14:45.513395+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -105405,7 +105405,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-student",
-      "generated_at": "2026-11-28T14:11:24.070135+00:00",
+      "generated_at": "2026-11-29T14:14:45.513554+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -106270,7 +106270,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-founder",
-      "generated_at": "2026-11-28T14:11:24.070372+00:00",
+      "generated_at": "2026-11-29T14:14:45.513694+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -107135,7 +107135,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.070589+00:00",
+      "generated_at": "2026-11-29T14:14:45.513834+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -108000,7 +108000,7 @@
     },
     {
       "report_id": "united-states-san-francisco-career-agent",
-      "generated_at": "2026-11-28T14:11:24.070806+00:00",
+      "generated_at": "2026-11-29T14:14:45.513978+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -108865,7 +108865,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.071024+00:00",
+      "generated_at": "2026-11-29T14:14:45.514123+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -109730,7 +109730,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.071252+00:00",
+      "generated_at": "2026-11-29T14:14:45.514266+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -110595,7 +110595,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.071470+00:00",
+      "generated_at": "2026-11-29T14:14:45.514408+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -111460,7 +111460,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.071714+00:00",
+      "generated_at": "2026-11-29T14:14:45.514566+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -112325,7 +112325,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.071920+00:00",
+      "generated_at": "2026-11-29T14:14:45.514706+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -113190,7 +113190,7 @@
     },
     {
       "report_id": "united-states-san-francisco-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.072130+00:00",
+      "generated_at": "2026-11-29T14:14:45.514848+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -114055,7 +114055,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.072412+00:00",
+      "generated_at": "2026-11-29T14:14:45.515022+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -114920,7 +114920,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.072628+00:00",
+      "generated_at": "2026-11-29T14:14:45.515160+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -115785,7 +115785,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.072826+00:00",
+      "generated_at": "2026-11-29T14:14:45.515297+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -116650,7 +116650,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.073034+00:00",
+      "generated_at": "2026-11-29T14:14:45.515449+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -117515,7 +117515,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.073254+00:00",
+      "generated_at": "2026-11-29T14:14:45.515593+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -118380,7 +118380,7 @@
     },
     {
       "report_id": "united-states-san-francisco-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.073457+00:00",
+      "generated_at": "2026-11-29T14:14:45.515727+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -119245,7 +119245,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.073674+00:00",
+      "generated_at": "2026-11-29T14:14:45.515868+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -120110,7 +120110,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.073892+00:00",
+      "generated_at": "2026-11-29T14:14:45.516009+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -120975,7 +120975,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-student",
-      "generated_at": "2026-11-28T14:11:24.074093+00:00",
+      "generated_at": "2026-11-29T14:14:45.516140+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -121840,7 +121840,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.074313+00:00",
+      "generated_at": "2026-11-29T14:14:45.516276+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -122705,7 +122705,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.074522+00:00",
+      "generated_at": "2026-11-29T14:14:45.516413+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -123570,7 +123570,7 @@
     },
     {
       "report_id": "united-states-san-francisco-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.074728+00:00",
+      "generated_at": "2026-11-29T14:14:45.516564+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -124435,7 +124435,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-developer",
-      "generated_at": "2026-11-28T14:11:24.074932+00:00",
+      "generated_at": "2026-11-29T14:14:45.516724+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -125300,7 +125300,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.075148+00:00",
+      "generated_at": "2026-11-29T14:14:45.516870+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -126165,7 +126165,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-student",
-      "generated_at": "2026-11-28T14:11:24.075374+00:00",
+      "generated_at": "2026-11-29T14:14:45.517002+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -127030,7 +127030,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-founder",
-      "generated_at": "2026-11-28T14:11:24.075579+00:00",
+      "generated_at": "2026-11-29T14:14:45.517137+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -127895,7 +127895,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.075781+00:00",
+      "generated_at": "2026-11-29T14:14:45.517282+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -128760,7 +128760,7 @@
     },
     {
       "report_id": "united-states-san-francisco-research-agent",
-      "generated_at": "2026-11-28T14:11:24.075987+00:00",
+      "generated_at": "2026-11-29T14:14:45.517425+00:00",
       "location": {
         "country": "United States",
         "city": "San Francisco"
@@ -129625,7 +129625,7 @@
     },
     {
       "report_id": "india-bengaluru-career-developer",
-      "generated_at": "2026-11-28T14:11:24.076207+00:00",
+      "generated_at": "2026-11-29T14:14:45.517585+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -130474,7 +130474,7 @@
     },
     {
       "report_id": "india-bengaluru-career-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.076422+00:00",
+      "generated_at": "2026-11-29T14:14:45.517731+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -131323,7 +131323,7 @@
     },
     {
       "report_id": "india-bengaluru-career-student",
-      "generated_at": "2026-11-28T14:11:24.077279+00:00",
+      "generated_at": "2026-11-29T14:14:45.518396+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -132172,7 +132172,7 @@
     },
     {
       "report_id": "india-bengaluru-career-founder",
-      "generated_at": "2026-11-28T14:11:24.077489+00:00",
+      "generated_at": "2026-11-29T14:14:45.518573+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -133021,7 +133021,7 @@
     },
     {
       "report_id": "india-bengaluru-career-enterprise",
-      "generated_at": "2026-11-28T14:11:24.077700+00:00",
+      "generated_at": "2026-11-29T14:14:45.518714+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -133870,7 +133870,7 @@
     },
     {
       "report_id": "india-bengaluru-career-agent",
-      "generated_at": "2026-11-28T14:11:24.077922+00:00",
+      "generated_at": "2026-11-29T14:14:45.518858+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -134735,7 +134735,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-developer",
-      "generated_at": "2026-11-28T14:11:24.078130+00:00",
+      "generated_at": "2026-11-29T14:14:45.519001+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -135584,7 +135584,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.078354+00:00",
+      "generated_at": "2026-11-29T14:14:45.519143+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -136433,7 +136433,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-student",
-      "generated_at": "2026-11-28T14:11:24.078570+00:00",
+      "generated_at": "2026-11-29T14:14:45.519290+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -137282,7 +137282,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-founder",
-      "generated_at": "2026-11-28T14:11:24.078786+00:00",
+      "generated_at": "2026-11-29T14:14:45.519450+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -138131,7 +138131,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-enterprise",
-      "generated_at": "2026-11-28T14:11:24.078992+00:00",
+      "generated_at": "2026-11-29T14:14:45.519591+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -138980,7 +138980,7 @@
     },
     {
       "report_id": "india-bengaluru-build_portfolio-agent",
-      "generated_at": "2026-11-28T14:11:24.079221+00:00",
+      "generated_at": "2026-11-29T14:14:45.519732+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -139845,7 +139845,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-developer",
-      "generated_at": "2026-11-28T14:11:24.079431+00:00",
+      "generated_at": "2026-11-29T14:14:45.519871+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -140694,7 +140694,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.079640+00:00",
+      "generated_at": "2026-11-29T14:14:45.520009+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -141559,7 +141559,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-student",
-      "generated_at": "2026-11-28T14:11:24.079844+00:00",
+      "generated_at": "2026-11-29T14:14:45.520147+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -142424,7 +142424,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-founder",
-      "generated_at": "2026-11-28T14:11:24.080056+00:00",
+      "generated_at": "2026-11-29T14:14:45.520286+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -143289,7 +143289,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-enterprise",
-      "generated_at": "2026-11-28T14:11:24.080273+00:00",
+      "generated_at": "2026-11-29T14:14:45.520418+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -144154,7 +144154,7 @@
     },
     {
       "report_id": "india-bengaluru-create_agents-agent",
-      "generated_at": "2026-11-28T14:11:24.080481+00:00",
+      "generated_at": "2026-11-29T14:14:45.520565+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -145019,7 +145019,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-developer",
-      "generated_at": "2026-11-28T14:11:24.080694+00:00",
+      "generated_at": "2026-11-29T14:14:45.520724+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -145868,7 +145868,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.080910+00:00",
+      "generated_at": "2026-11-29T14:14:45.520875+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -146717,7 +146717,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-student",
-      "generated_at": "2026-11-28T14:11:24.081118+00:00",
+      "generated_at": "2026-11-29T14:14:45.521011+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -147566,7 +147566,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-founder",
-      "generated_at": "2026-11-28T14:11:24.081337+00:00",
+      "generated_at": "2026-11-29T14:14:45.521156+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -148415,7 +148415,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-enterprise",
-      "generated_at": "2026-11-28T14:11:24.081543+00:00",
+      "generated_at": "2026-11-29T14:14:45.521295+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -149264,7 +149264,7 @@
     },
     {
       "report_id": "india-bengaluru-startup-agent",
-      "generated_at": "2026-11-28T14:11:24.081798+00:00",
+      "generated_at": "2026-11-29T14:14:45.521478+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -150129,7 +150129,7 @@
     },
     {
       "report_id": "india-bengaluru-research-developer",
-      "generated_at": "2026-11-28T14:11:24.082008+00:00",
+      "generated_at": "2026-11-29T14:14:45.521618+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -150978,7 +150978,7 @@
     },
     {
       "report_id": "india-bengaluru-research-ai_engineer",
-      "generated_at": "2026-11-28T14:11:24.082232+00:00",
+      "generated_at": "2026-11-29T14:14:45.521755+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -151827,7 +151827,7 @@
     },
     {
       "report_id": "india-bengaluru-research-student",
-      "generated_at": "2026-11-28T14:11:24.082437+00:00",
+      "generated_at": "2026-11-29T14:14:45.521891+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -152676,7 +152676,7 @@
     },
     {
       "report_id": "india-bengaluru-research-founder",
-      "generated_at": "2026-11-28T14:11:24.082637+00:00",
+      "generated_at": "2026-11-29T14:14:45.522027+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -153525,7 +153525,7 @@
     },
     {
       "report_id": "india-bengaluru-research-enterprise",
-      "generated_at": "2026-11-28T14:11:24.082837+00:00",
+      "generated_at": "2026-11-29T14:14:45.522165+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
@@ -154374,7 +154374,7 @@
     },
     {
       "report_id": "india-bengaluru-research-agent",
-      "generated_at": "2026-11-28T14:11:24.083047+00:00",
+      "generated_at": "2026-11-29T14:14:45.522304+00:00",
       "location": {
         "country": "India",
         "city": "Bengaluru"
