@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:22:14.600908+00:00",
+  "generated_at": "2026-12-11T23:51:25.650927+00:00",
   "overall": "up",
   "counts": {
     "up": 32,
@@ -32,10 +32,10 @@
       "category": "signal_source",
       "url": "https://api.github.com",
       "role": "developer activity signals",
-      "checked_at": "2026-12-10T23:22:13.380066+00:00",
+      "checked_at": "2026-12-11T23:51:22.579341+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 27,
+      "latency_ms": 102,
       "detail": "HTTP 200"
     },
     {
@@ -43,10 +43,10 @@
       "category": "signal_source",
       "url": "https://huggingface.co/api/models?limit=1",
       "role": "AI builder activity signals",
-      "checked_at": "2026-12-10T23:22:13.380266+00:00",
+      "checked_at": "2026-12-11T23:51:22.579551+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 47,
+      "latency_ms": 110,
       "detail": "HTTP 200"
     },
     {
@@ -54,10 +54,10 @@
       "category": "ai_gateway",
       "url": "https://ruslanmv-ollabridge.hf.space/v1/models",
       "role": "live AI plan narration",
-      "checked_at": "2026-12-10T23:22:13.380430+00:00",
+      "checked_at": "2026-12-11T23:51:22.579659+00:00",
       "status": "up",
       "http_status": 401,
-      "latency_ms": 35,
+      "latency_ms": 526,
       "detail": "HTTP 401 — reachable, auth required"
     },
     {
@@ -65,10 +65,10 @@
       "category": "course_provider",
       "url": "https://learn.microsoft.com/en-us/training/",
       "role": "official training & certs",
-      "checked_at": "2026-12-10T23:22:13.380837+00:00",
+      "checked_at": "2026-12-11T23:51:22.579813+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 167,
+      "latency_ms": 313,
       "detail": "HTTP 200"
     },
     {
@@ -76,10 +76,10 @@
       "category": "course_provider",
       "url": "https://www.edx.org/",
       "role": "structured course catalog",
-      "checked_at": "2026-12-10T23:22:13.381057+00:00",
+      "checked_at": "2026-12-11T23:51:22.580115+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 126,
+      "latency_ms": 305,
       "detail": "HTTP 200"
     },
     {
@@ -87,7 +87,7 @@
       "category": "course_provider",
       "url": "https://www.googleapis.com/youtube/v3/videos",
       "role": "video course discovery",
-      "checked_at": "2026-12-10T23:22:13.381199+00:00",
+      "checked_at": "2026-12-11T23:51:22.580298+00:00",
       "status": "skipped",
       "http_status": null,
       "latency_ms": null,
@@ -98,7 +98,7 @@
       "category": "search_provider",
       "url": "https://api.tavily.com",
       "role": "AI course discovery",
-      "checked_at": "2026-12-10T23:22:13.381432+00:00",
+      "checked_at": "2026-12-11T23:51:22.580443+00:00",
       "status": "skipped",
       "http_status": null,
       "latency_ms": null,
@@ -109,7 +109,7 @@
       "category": "search_provider",
       "url": "https://api.search.brave.com/res/v1/web/search",
       "role": "site-restricted course discovery",
-      "checked_at": "2026-12-10T23:22:13.381454+00:00",
+      "checked_at": "2026-12-11T23:51:22.580457+00:00",
       "status": "skipped",
       "http_status": null,
       "latency_ms": null,
@@ -120,10 +120,10 @@
       "category": "course_url",
       "url": "https://docs.python.org/3/tutorial/",
       "role": "resource · openedx",
-      "checked_at": "2026-12-10T23:22:13.381586+00:00",
+      "checked_at": "2026-12-11T23:51:22.580689+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 28,
+      "latency_ms": 60,
       "detail": "HTTP 200"
     },
     {
@@ -131,10 +131,10 @@
       "category": "course_url",
       "url": "https://docs.github.com/get-started",
       "role": "resource · youtube",
-      "checked_at": "2026-12-10T23:22:13.381609+00:00",
+      "checked_at": "2026-12-11T23:51:22.580699+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 40,
+      "latency_ms": 120,
       "detail": "HTTP 200"
     },
     {
@@ -142,10 +142,10 @@
       "category": "course_url",
       "url": "https://docs.pytest.org/en/stable/",
       "role": "resource · youtube",
-      "checked_at": "2026-12-10T23:22:13.381643+00:00",
+      "checked_at": "2026-12-11T23:51:22.580734+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 267,
+      "latency_ms": 398,
       "detail": "HTTP 200"
     },
     {
@@ -153,10 +153,10 @@
       "category": "course_url",
       "url": "https://fastapi.tiangolo.com/tutorial/",
       "role": "resource · openedx",
-      "checked_at": "2026-12-10T23:22:13.444474+00:00",
+      "checked_at": "2026-12-11T23:51:22.671635+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 108,
+      "latency_ms": 137,
       "detail": "HTTP 200"
     },
     {
@@ -164,10 +164,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/python-first-steps/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.450702+00:00",
+      "checked_at": "2026-12-11T23:51:22.709963+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 559,
+      "latency_ms": 1280,
       "detail": "HTTP 200"
     },
     {
@@ -175,10 +175,10 @@
       "category": "course_url",
       "url": "https://www.postgresql.org/docs/current/tutorial.html",
       "role": "resource · openedx",
-      "checked_at": "2026-12-10T23:22:13.453456+00:00",
+      "checked_at": "2026-12-11T23:51:22.717876+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 459,
+      "latency_ms": 102,
       "detail": "HTTP 200"
     },
     {
@@ -186,10 +186,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/develop-ai-solutions-azure-openai/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.463097+00:00",
+      "checked_at": "2026-12-11T23:51:22.732989+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 476,
+      "latency_ms": 1948,
       "detail": "HTTP 200"
     },
     {
@@ -197,10 +197,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/modules/fundamentals-generative-ai/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.464776+00:00",
+      "checked_at": "2026-12-11T23:51:22.809229+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 282,
+      "latency_ms": 1252,
       "detail": "HTTP 200"
     },
     {
@@ -208,10 +208,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/modules/use-own-data-azure-openai/",
       "role": "resource · youtube",
-      "checked_at": "2026-12-10T23:22:13.547855+00:00",
+      "checked_at": "2026-12-11T23:51:22.820242+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 459,
+      "latency_ms": 1759,
       "detail": "HTTP 200"
     },
     {
@@ -219,10 +219,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/",
       "role": "resource · openedx",
-      "checked_at": "2026-12-10T23:22:13.553841+00:00",
+      "checked_at": "2026-12-11T23:51:22.916416+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 107,
+      "latency_ms": 436,
       "detail": "HTTP 200"
     },
     {
@@ -230,10 +230,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/create-machine-learn-models/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.587878+00:00",
+      "checked_at": "2026-12-11T23:51:22.922578+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 330,
+      "latency_ms": 833,
       "detail": "HTTP 200"
     },
     {
@@ -241,10 +241,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/responsible-ai-business-principles/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.662377+00:00",
+      "checked_at": "2026-12-11T23:51:23.011394+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 353,
+      "latency_ms": 886,
       "detail": "HTTP 200"
     },
     {
@@ -252,10 +252,10 @@
       "category": "course_url",
       "url": "https://modelcontextprotocol.io/introduction",
       "role": "resource · youtube",
-      "checked_at": "2026-12-10T23:22:13.691086+00:00",
+      "checked_at": "2026-12-11T23:51:23.134261+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 343,
+      "latency_ms": 358,
       "detail": "HTTP 200"
     },
     {
@@ -263,10 +263,10 @@
       "category": "course_url",
       "url": "https://developers.google.com/tech-writing",
       "role": "resource · youtube",
-      "checked_at": "2026-12-10T23:22:13.748262+00:00",
+      "checked_at": "2026-12-11T23:51:23.353555+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 272,
+      "latency_ms": 235,
       "detail": "HTTP 200"
     },
     {
@@ -274,10 +274,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/azure-fundamentals/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.912904+00:00",
+      "checked_at": "2026-12-11T23:51:23.493000+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 380,
+      "latency_ms": 1368,
       "detail": "HTTP 200"
     },
     {
@@ -285,10 +285,10 @@
       "category": "course_url",
       "url": "https://learn.microsoft.com/training/paths/secure-your-cloud-data/",
       "role": "resource · microsoft_learn",
-      "checked_at": "2026-12-10T23:22:13.918714+00:00",
+      "checked_at": "2026-12-11T23:51:23.588764+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 381,
+      "latency_ms": 815,
       "detail": "HTTP 200"
     },
     {
@@ -296,10 +296,10 @@
       "category": "course_url",
       "url": "https://anthropic.skilljar.com/",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:13.939769+00:00",
+      "checked_at": "2026-12-11T23:51:23.756702+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 311,
+      "latency_ms": 479,
       "detail": "HTTP 200"
     },
     {
@@ -307,10 +307,10 @@
       "category": "course_url",
       "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.008079+00:00",
+      "checked_at": "2026-12-11T23:51:23.898211+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 91,
+      "latency_ms": 181,
       "detail": "HTTP 200"
     },
     {
@@ -318,10 +318,10 @@
       "category": "course_url",
       "url": "https://github.com/anthropics/anthropic-cookbook",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.010620+00:00",
+      "checked_at": "2026-12-11T23:51:23.990399+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 439,
+      "latency_ms": 528,
       "detail": "HTTP 200"
     },
     {
@@ -329,10 +329,10 @@
       "category": "course_url",
       "url": "https://github.com/anthropics/anthropic-quickstarts",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.016374+00:00",
+      "checked_at": "2026-12-11T23:51:24.062222+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 484,
+      "latency_ms": 481,
       "detail": "HTTP 200"
     },
     {
@@ -340,10 +340,10 @@
       "category": "course_url",
       "url": "https://docs.anthropic.com/en/api/overview",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.021600+00:00",
+      "checked_at": "2026-12-11T23:51:24.080616+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 248,
+      "latency_ms": 287,
       "detail": "HTTP 200"
     },
     {
@@ -351,10 +351,10 @@
       "category": "course_url",
       "url": "https://docs.anthropic.com/en/docs/agents-and-tools/mcp",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.034967+00:00",
+      "checked_at": "2026-12-11T23:51:24.236157+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 386,
+      "latency_ms": 1409,
       "detail": "HTTP 200"
     },
     {
@@ -362,10 +362,10 @@
       "category": "course_url",
       "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.100536+00:00",
+      "checked_at": "2026-12-11T23:51:24.369454+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 142,
+      "latency_ms": 184,
       "detail": "HTTP 200"
     },
     {
@@ -373,10 +373,10 @@
       "category": "course_url",
       "url": "https://www.anthropic.com/learn",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.244105+00:00",
+      "checked_at": "2026-12-11T23:51:24.404303+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 207,
+      "latency_ms": 232,
       "detail": "HTTP 200"
     },
     {
@@ -384,10 +384,10 @@
       "category": "course_url",
       "url": "https://www.anthropic.com/partners",
       "role": "resource · anthropic",
-      "checked_at": "2026-12-10T23:22:14.251657+00:00",
+      "checked_at": "2026-12-11T23:51:24.519249+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 344,
+      "latency_ms": 404,
       "detail": "HTTP 200"
     },
     {
@@ -395,10 +395,10 @@
       "category": "certification",
       "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
       "role": "official blueprint · Amazon Web Services",
-      "checked_at": "2026-12-10T23:22:14.271301+00:00",
+      "checked_at": "2026-12-11T23:51:24.543602+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 119,
+      "latency_ms": 120,
       "detail": "HTTP 200"
     },
     {
@@ -406,10 +406,10 @@
       "category": "certification",
       "url": "https://learn.microsoft.com/credentials/certifications/azure-ai-engineer/",
       "role": "official blueprint · Microsoft",
-      "checked_at": "2026-12-10T23:22:14.294024+00:00",
+      "checked_at": "2026-12-11T23:51:24.553989+00:00",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 209,
+      "latency_ms": 653,
       "detail": "HTTP 200"
     }
   ],
@@ -419,28 +419,28 @@
       "ok": true,
       "mode": "static",
       "detail": "30 curated offline resources available.",
-      "checked_at": "2026-12-10T23:22:14.600838+00:00"
+      "checked_at": "2026-12-11T23:51:25.650865+00:00"
     },
     {
       "provider": "web_search",
       "ok": false,
       "mode": "disabled",
       "detail": "Set TAVILY_API_KEY, BRAVE_API_KEY, or SCOUT_ENABLE_WEB_DISCOVERY=1.",
-      "checked_at": "2026-12-10T23:22:14.600866+00:00"
+      "checked_at": "2026-12-11T23:51:25.650888+00:00"
     },
     {
       "provider": "udemy",
       "ok": false,
       "mode": "disabled",
       "detail": "Set TAVILY_API_KEY, BRAVE_API_KEY, or SCOUT_ENABLE_WEB_DISCOVERY=1.",
-      "checked_at": "2026-12-10T23:22:14.600874+00:00"
+      "checked_at": "2026-12-11T23:51:25.650895+00:00"
     },
     {
       "provider": "coursera",
       "ok": false,
       "mode": "disabled",
       "detail": "Set TAVILY_API_KEY, BRAVE_API_KEY, or SCOUT_ENABLE_WEB_DISCOVERY=1.",
-      "checked_at": "2026-12-10T23:22:14.600881+00:00"
+      "checked_at": "2026-12-11T23:51:25.650900+00:00"
     }
   ]
 }
