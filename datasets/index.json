@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T12:41:26.566013+00:00",
+  "generated_at": "2026-12-23T12:18:42.162549+00:00",
   "latest": "latest.json",
   "batches": "batches/latest.json",
   "global": "global/latest.json",
-  "snapshot": "snapshots/2026-12-22.json",
+  "snapshot": "snapshots/2026-12-23.json",
   "topics": [
     "topics/ai-agents/latest.json",
     "topics/rag/latest.json",
